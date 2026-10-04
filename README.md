@@ -2,7 +2,7 @@
 
 [![GitHub release](https://img.shields.io/github/v/release/6EFB0D/pdf-handler?style=flat-square)](https://github.com/6EFB0D/pdf-handler/releases/latest)
 [![GitHub all releases](https://img.shields.io/github/downloads/6EFB0D/pdf-handler/total?style=flat-square&label=total%20downloads&cacheSeconds=3600)](https://github.com/6EFB0D/pdf-handler/releases)
-[![GitHub release downloads](https://img.shields.io/github/downloads/6EFB0D/pdf-handler/v1.4.19/total?style=flat-square&label=v1.4.19%20downloads&cacheSeconds=3600)](https://github.com/6EFB0D/pdf-handler/releases/tag/v1.4.19)
+[![GitHub release downloads](https://img.shields.io/github/downloads/6EFB0D/pdf-handler/v1.4.21/total?style=flat-square&label=v1.4.21%20downloads&cacheSeconds=3600)](https://github.com/6EFB0D/pdf-handler/releases/tag/v1.4.21)
 [![License](https://img.shields.io/github/license/6EFB0D/pdf-handler?style=flat-square)](LICENSE)
 
 **LeafDesk**（旧称 pdfHandler / PDFハンドラ）は、ファイルサーバーやローカルフォルダ上の PDF を、Windows デスクトップから効率よく閲覧・整理・編集するためのアプリケーションです。
@@ -32,7 +32,8 @@
 ## ダウンロード（インストーラ）
 
 **Latest（`releases/latest`）は [v1.4.19](https://github.com/6EFB0D/pdf-handler/releases/latest) です**（N-up 正式含む）。  
-v1.4.17 は先行版のため、新規導入は **v1.4.19** を推奨します。
+評価用の **[v1.4.21（prerelease）](https://github.com/6EFB0D/pdf-handler/releases/tag/v1.4.21)** もあります（キーマン UX 合間。Assets から取得）。  
+新規導入の安定版は当面 **v1.4.19** を推奨します。
 
 **重要**: インストーラは Releases 各ページの **一番下「Assets」** から取得してください。ページ上部の「Source code (zip)」はアプリではありません。
 
