@@ -10,7 +10,7 @@
 | | |
 |---|---|
 | **製品紹介・購入** | [LeafDesk 製品ページ](https://office-goplan.com/leafdesk) |
-| **ダウンロード** | [GitHub Releases](https://github.com/6EFB0D/pdf-handler/releases/latest) — **Latest = v1.6.23**。ページ下部の **Assets** から取得 |
+| **ダウンロード** | [GitHub Releases](https://github.com/6EFB0D/pdf-handler/releases/latest) — **Latest = v1.7.24**。ページ下部の **Assets** から取得 |
 | **お問い合わせ** | [Google フォーム](https://docs.google.com/forms/d/1NpXzk1kyUn2LhUzQhhMHq_tnT1oOGAsv561L-7nMfos/viewform) |
 
 ## できること
@@ -32,8 +32,8 @@
 
 ## ダウンロード（インストーラ）
 
-**Latest（`releases/latest`）は [v1.6.23](https://github.com/6EFB0D/pdf-handler/releases/latest) です。**  
-新規導入は **v1.6.23** を推奨します。
+**Latest（`releases/latest`）は [v1.7.24](https://github.com/6EFB0D/pdf-handler/releases/latest) です。**  
+新規導入は **v1.7.24** を推奨します。
 
 **重要**: インストーラは Releases 各ページの **一番下「Assets」** から取得してください。ページ上部の「Source code (zip)」はアプリではありません。
 
@@ -43,7 +43,7 @@
 
 | ファイル | 用途 |
 |----------|------|
-| `LeafDesk-<version>-prod-setup.zip` | ZIP を展開して中の `setup.exe` を実行（例: `LeafDesk-1.6.23-prod-setup.zip`。取説 .txt 同梱） |
+| `LeafDesk-<version>-prod-setup.zip` | ZIP を展開して中の `setup.exe` を実行（例: `LeafDesk-1.7.24-prod-setup.zip`。取説 .txt 同梱） |
 | `LeafDesk-<version>-prod-setup.exe` | 同じインストーラの直接配布 |
 | `LeafDesk-<version>-prod-setup-checksum.txt` | setup.exe の SHA-256（任意） |
 
