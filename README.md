@@ -10,7 +10,7 @@
 | | |
 |---|---|
 | **製品紹介・購入** | [LeafDesk 製品ページ](https://office-goplan.com/leafdesk) |
-| **ダウンロード** | [GitHub Releases](https://github.com/6EFB0D/pdf-handler/releases/latest) — **Latest = v1.7.24**。ページ下部の **Assets** から取得 |
+| **ダウンロード** | [GitHub Releases](https://github.com/6EFB0D/pdf-handler/releases/latest) — **Latest = v1.7.25**。ページ下部の **Assets** から取得 |
 | **お問い合わせ** | [Google フォーム](https://docs.google.com/forms/d/1NpXzk1kyUn2LhUzQhhMHq_tnT1oOGAsv561L-7nMfos/viewform) |
 
 ## できること
@@ -32,9 +32,8 @@
 
 ## ダウンロード（インストーラ）
 
-**Latest（`releases/latest`）は [v1.7.24](https://github.com/6EFB0D/pdf-handler/releases/latest) です。**  
-次版の **[v1.7.25（prerelease）](https://github.com/6EFB0D/pdf-handler/releases/tag/v1.7.25)** もあります（標準倍率付近の見え方、倍率とページの直接入力。Assets から取得）。  
-新規導入の安定版は当面 **v1.7.24** を推奨します。
+**Latest（`releases/latest`）は [v1.7.25](https://github.com/6EFB0D/pdf-handler/releases/latest) です。**  
+新規導入は **v1.7.25** を推奨します。
 
 **重要**: インストーラは Releases 各ページの **一番下「Assets」** から取得してください。ページ上部の「Source code (zip)」はアプリではありません。
 
