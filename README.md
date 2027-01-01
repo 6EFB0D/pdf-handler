@@ -2,7 +2,7 @@
 
 [![GitHub release](https://img.shields.io/github/v/release/6EFB0D/pdf-handler?style=flat-square)](https://github.com/6EFB0D/pdf-handler/releases/latest)
 [![GitHub all releases](https://img.shields.io/github/downloads/6EFB0D/pdf-handler/total?style=flat-square&label=total%20downloads&cacheSeconds=3600)](https://github.com/6EFB0D/pdf-handler/releases)
-[![GitHub release downloads](https://img.shields.io/github/downloads/6EFB0D/pdf-handler/v1.7.24/total?style=flat-square&label=v1.7.24%20downloads&cacheSeconds=3600)](https://github.com/6EFB0D/pdf-handler/releases/tag/v1.7.24)
+[![GitHub release downloads](https://img.shields.io/github/downloads/6EFB0D/pdf-handler/v1.7.25/total?style=flat-square&label=v1.7.25%20downloads&cacheSeconds=3600)](https://github.com/6EFB0D/pdf-handler/releases/tag/v1.7.25)
 [![License](https://img.shields.io/github/license/6EFB0D/pdf-handler?style=flat-square)](LICENSE)
 
 **LeafDesk**（旧称 pdfHandler / PDFハンドラ）は、ファイルサーバーやローカルフォルダ上の PDF を、Windows デスクトップから効率よく閲覧・整理・編集するためのアプリケーションです。
@@ -17,7 +17,7 @@
 
 | 機能 | 説明 |
 |------|------|
-| PDF プレビュー | フォルダを開き、一覧から PDF を選んで右ペインに表示。メニュー「表示」→「プレビュー品質」で、速さ優先／標準／きれいさ優先を選べます（既定は標準） |
+| PDF プレビュー | フォルダを開き、一覧から PDF を選んで右ペインに表示。メニュー「表示」→「プレビュー品質」で、速さ優先／標準／きれいさ優先を選べます（既定は標準）。倍率とページは数字でも指定できます |
 | ファイル名変更 | プレビュー中でも F2 でリネーム（ファイルロックを回避） |
 | PDF 結合・分割 | 複数 PDF の結合、ページ指定での分割。分割では「元の PDF を残す」を選べます（既定は残す） |
 | N-up（面付け） | 複数ページを 1 枚にまとめる（2／4／6／9-in-1、用紙 A4／A3、縦／横）。配置はセルに合わせて回転、または原稿の向きのまま縮小 |
@@ -33,7 +33,8 @@
 ## ダウンロード（インストーラ）
 
 **Latest（`releases/latest`）は [v1.7.24](https://github.com/6EFB0D/pdf-handler/releases/latest) です。**  
-新規導入は **v1.7.24** を推奨します。
+次版の **[v1.7.25（prerelease）](https://github.com/6EFB0D/pdf-handler/releases/tag/v1.7.25)** もあります（標準倍率付近の見え方、倍率とページの直接入力。Assets から取得）。  
+新規導入の安定版は当面 **v1.7.24** を推奨します。
 
 **重要**: インストーラは Releases 各ページの **一番下「Assets」** から取得してください。ページ上部の「Source code (zip)」はアプリではありません。
 
@@ -43,7 +44,7 @@
 
 | ファイル | 用途 |
 |----------|------|
-| `LeafDesk-<version>-prod-setup.zip` | ZIP を展開して中の `setup.exe` を実行（例: `LeafDesk-1.7.24-prod-setup.zip`。取説 .txt 同梱） |
+| `LeafDesk-<version>-prod-setup.zip` | ZIP を展開して中の `setup.exe` を実行（例: `LeafDesk-1.7.25-prod-setup.zip`。取説 .txt 同梱） |
 | `LeafDesk-<version>-prod-setup.exe` | 同じインストーラの直接配布 |
 | `LeafDesk-<version>-prod-setup-checksum.txt` | setup.exe の SHA-256（任意） |
 
